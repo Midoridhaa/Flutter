@@ -1,0 +1,19 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /users/{document} {
+      allow create: if request.auth != null && request.auth.uid == document;
+      allow read: if request.auth != null && request.auth.uid == document;
+      allow update: if request.auth != null && request.auth.uid == document;
+      allow delete: if request.auth != null && request.auth.uid == document;
+    }
+
+    match /campagnes/{document} {
+      allow create, read, update, delete: if true;
+    }
+
+    match /leads/{document} {
+      allow create, read, update, delete: if true;
+    }
+  }
+}

@@ -1,0 +1,3 @@
+[mcp_servers.flutterflow_ai]
+command = "dart"
+args = ["run", "C:\\Users\\ridha\\Desktop\\flutterflow-marketing-ai\\.flutterflow/sdk/flutterflow_ai\\mcp\\server.dart", "--dir", "C:\\Users\\ridha\\Desktop\\flutterflow-marketing-ai"]
